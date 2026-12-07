@@ -103,10 +103,9 @@ in settings set:
 
 
 *** add-ons
-- uBlock Origin
-- ClearURLs
 - Bitwarden
-- Simple Translate
+- uBlock Origin, ClearURLs
+- Simple Translate, TinEye
 
 
 **** GNOME Shell integration
@@ -272,10 +271,11 @@ install specific package for thinkpad's fan:
 - setup =Wi-Fi non persistent MAC randomization= to true
 - setup animations to 0.5x
 
+
 ** F-Droid Basic, installs:
 - Olauncher, Orgzly Revived, Fennec
 - BasicSync, SpamBlocker, NewPipe, OpenTune
-- Tuta Calendar, Tuta, OpenCalc
+- Tuta Calendar, Tuta, OpenCalc, OpenTracks
 - Aegis Authenticator, Audio Recorder
 - Loop Habit Tracker, Lux Alarm
 - Aurora Store
