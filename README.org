@@ -274,11 +274,11 @@ install specific package for thinkpad's fan:
 
 ** F-Droid Basic, installs:
 - Olauncher, Orgzly Revived, Fennec
-- BasicSync, SpamBlocker, NewPipe, OpenTune
+- BasicSync, SpamBlocker, NewPipe, Metrolist
 - Tuta Calendar, Tuta, OpenCalc
 - Aegis Authenticator, Audio Recorder
 - Loop Habit Tracker, Lux Alarm
-- Aurora Store
+- Aurora Store, Obtainium
 
 
 ** Aurora Store, installs:
