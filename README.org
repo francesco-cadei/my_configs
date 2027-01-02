@@ -274,7 +274,7 @@ install specific package for thinkpad's fan:
 
 ** F-Droid Basic, installs:
 - Olauncher, Orgzly Revived, Fennec
-- BasicSync, SpamBlocker, NewPipe, Metrolist
+- BasicSync, SpamBlocker, PipePipe, Metrolist
 - Tuta Calendar, Tuta, OpenCalc
 - Aegis Authenticator, Audio Recorder
 - Loop Habit Tracker, Lux Alarm
@@ -300,7 +300,7 @@ install specific package for thinkpad's fan:
 - Olaucher, HeliBoard, BasicSync
 - F-Droid Basic, Aurora Store, Orgzly Revived
 - Fennec (and extensions), Claude, LibreTorrent
-- Librera FD, mpv, NewPipe, MuPDF mini
+- Librera FD, mpv, PipePipe, MuPDF mini
 - Bitwarden, Tuta Calendar, Tuta
 - Google Earth, Maps, Udemy, Saber
 - Aegis Authenticator
